@@ -1,0 +1,2 @@
+Prueba,Cantidad_principiantes,Cantidad_intermedios,Media_principiantes,Media_intermedios,Estadistico_t,Valor_p,Diferencia_medias,IC_inferior,IC_superior,Shapiro_principiantes,Shapiro_intermedios,Levene_p,Conclusion
+t de Student,28,33,37.714285714285715,53.42424242424242,-5.319834643174999,1.681216567658658e-06,-15.709956709956707,-21.619078491950418,-9.800834927962995,0.06724554032001231,0.4705629113230855,0.14602929172282755,Se rechaza la hipotesis nula.

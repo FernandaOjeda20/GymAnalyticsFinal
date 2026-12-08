@@ -1,0 +1,4 @@
+id_usuario,edad,dias_semana,duracion_minutos,tipo_entrenamiento,nivel,horario,meses_experiencia,satisfaccion
+GYM011,28,6,250.0,Pesas,Avanzado,Vespertino,27,9
+GYM046,37,6,300.0,Cardio,Avanzado,Matutino,34,5
+GYM101,24,6,280.0,Mixto,Avanzado,Nocturno,29,9
