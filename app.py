@@ -114,7 +114,15 @@ if pagina == "Inicio":
         "diferentes técnicas de análisis de datos."
     )
 
-    
+    st.write(   
+        "Gym Analytics es una plataforma interactiva diseñada "
+        "para analizar los hábitos de entrenamiento, la frecuencia "
+        "de asistencia y las preferencias de los usuarios de un "
+        "gimnasio. Mediante herramientas estadísticas y "
+        "visualizaciones dinámicas, permite identificar patrones "
+        "de comportamiento y generar estrategias para mejorar "
+        "la organización de las instalaciones y los servicios."
+    )
 
     # Filtros interactivos
     st.subheader("Filtros de usuarios")
