@@ -89,7 +89,7 @@ st.sidebar.markdown("### Información del proyecto")
 
 st.sidebar.write("Proyecto integrador")
 st.sidebar.write("Ingeniería en Sistemas Computacionales")
-st.sidebar.write("Datos simulados con fines académicos")
+
 
 st.sidebar.divider()
 
@@ -114,10 +114,7 @@ if pagina == "Inicio":
         "diferentes técnicas de análisis de datos."
     )
 
-    st.info(
-        "La información presentada corresponde a "
-        "usuarios ficticios y fue generada con fines académicos."
-    )
+    
 
     # Filtros interactivos
     st.subheader("Filtros de usuarios")
